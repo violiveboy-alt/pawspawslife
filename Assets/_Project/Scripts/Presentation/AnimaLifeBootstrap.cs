@@ -96,7 +96,7 @@ namespace AnimaLife.Presentation
             float d1 = (px - bx) * (ay - by) - (ax - bx) * (py - by);
             float d2 = (px - cx) * (by - cy) - (bx - cx) * (py - cy);
             float d3 = (px - ax) * (cy - ay) - (cx - ax) * (py - ay);
-            return !(d1 < 0 || d2 < 0 || d3 < 0) || !(d1 > 0 || d2 > 0 || d3 > 0);
+            return !((d1 < 0 || d2 < 0 || d3 < 0) && (d1 > 0 || d2 > 0 || d3 > 0));
         }
 
         public static void Select(CritterAgent agent) => _selected = agent;
