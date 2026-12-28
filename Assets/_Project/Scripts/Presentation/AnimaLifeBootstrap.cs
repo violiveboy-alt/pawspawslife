@@ -17,6 +17,7 @@ namespace AnimaLife.Presentation
         private void Start()
         {
             Random.InitState(worldSeed);
+            gameObject.AddComponent<WorldHud>();
             CreateGround();
             CreateResidents();
             SetupCamera();
