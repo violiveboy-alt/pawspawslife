@@ -19,6 +19,9 @@ Record decisions that affect architecture or scope here. Append new decisions wi
 | D-011 | Utility AI for initial autonomous decisions | Accepted | Explainable scoring and manageable MVP complexity. |
 | D-012 | Stable IDs and schemas for mod-friendly content | Accepted | Enables extensible data without promising arbitrary code mods. |
 | D-013 | GitHub Actions for Windows builds and EditMode/PlayMode tests | Accepted, pending validation | Automates checks; Unity licensing and project initialization must be configured. |
+| D-014 | Application coordinates simulation and persistence through interfaces | Accepted | Domain stays independent of Unity and storage implementation. |
+| D-015 | JSON save files use a restricted slot identifier and temporary-file replacement | Accepted | Prevents path traversal through slot names and reduces partial-write risk. |
+| D-016 | JSON polymorphic type metadata is disabled for saves | Accepted | Avoids unsafe type activation from save-file content. |
 
 ## Constraints
 - Do not claim a playable build until a Unity Editor build has completed and the artifact has been inspected.

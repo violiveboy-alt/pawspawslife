@@ -1,0 +1,17 @@
+{
+  "name": "AnimaLife.Application.Tests",
+  "rootNamespace": "AnimaLife.Application.Tests",
+  "references": [
+    "AnimaLife.Domain",
+    "AnimaLife.Application"
+  ],
+  "includePlatforms": ["Editor"],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": ["UNITY_INCLUDE_TESTS"],
+  "versionDefines": [],
+  "optionalUnityReferences": ["TestAssemblies"]
+}

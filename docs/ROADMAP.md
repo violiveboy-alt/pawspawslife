@@ -16,12 +16,16 @@ Status reflects repository work, not feature completion in a playable build.
 - [x] Milestones and acceptance criteria
 
 ## Stage 3 — Core runtime
-- [ ] Domain primitives and stable IDs
-- [ ] Simulation clock and tick scheduler
-- [ ] Seeded random abstraction
-- [ ] Typed event bus with immutable events
-- [ ] Save repository interfaces and versioned envelope
-- [ ] Bootstrap/composition root
+- [x] Domain primitives and stable IDs
+- [x] Simulation clock and tick scheduler
+- [x] Seeded random abstraction
+- [x] Typed event bus (event immutability remains a publisher contract)
+- [x] Save repository interface and versioned envelope
+- [x] Application runtime coordinator
+- [x] JSON persistence adapter
+- [x] EditMode tests authored for domain and application logic
+- [ ] Execute tests in Unity Editor/CI and verify JSON adapter on target platform
+- [ ] Add schema migration pipeline before changing the save schema
 - Acceptance: deterministic unit tests; Domain has no UnityEngine dependency.
 
 ## Stage 4 — Character generation
@@ -57,7 +61,7 @@ Status reflects repository work, not feature completion in a playable build.
 ## Stage 9 — Events and life history
 - [ ] Event definitions and triggers
 - [ ] Event resolution and history log
-- Acceptance: random outcomes are reproducible and persisted.
+Acceptance: random outcomes are reproducible and persisted.
 
 ## Stage 10 — Character editor
 - [ ] Species/body selection
