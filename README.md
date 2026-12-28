@@ -57,3 +57,8 @@ so a successful secret creation alone does not prove that the contents are valid
 See [docs/ROADMAP.md](docs/ROADMAP.md). A milestone is complete only after its
 acceptance criteria and relevant verification are satisfied. Authored tests are not
 reported as passing until a Unity test run finishes successfully.
+
+
+## First Unity gameplay slice
+
+The repository now includes a first runtime prototype. Follow [docs/PLAYABLE_SLICE.md](docs/PLAYABLE_SLICE.md) to create the demo scene from the Unity menu and run it. This is an early prototype with placeholder visuals, not the finished game.
