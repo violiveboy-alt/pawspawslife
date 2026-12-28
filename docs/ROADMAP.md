@@ -1,6 +1,6 @@
 # AnimaLife — Development roadmap
 
-Status reflects repository work, not feature completion in a playable build.
+Status reflects committed implementation and verified results, not intended functionality.
 
 ## Stage 1 — Repository foundation
 - [x] Repository structure and Unity package manifest
@@ -14,6 +14,7 @@ Status reflects repository work, not feature completion in a playable build.
 - [x] Data model and persistence contract
 - [x] Testing strategy
 - [x] Milestones and acceptance criteria
+- [x] CI licensing setup notes
 
 ## Stage 3 — Core runtime
 - [x] Domain primitives and stable IDs
@@ -23,7 +24,7 @@ Status reflects repository work, not feature completion in a playable build.
 - [x] Save repository interface and versioned envelope
 - [x] Application runtime coordinator
 - [x] JSON persistence adapter
-- [x] EditMode tests authored for domain and application logic
+- [x] EditMode tests authored for domain and persistence logic
 - [ ] Execute tests in Unity Editor/CI and verify JSON adapter on target platform
 - [ ] Add schema migration pipeline before changing the save schema
 - Acceptance: deterministic unit tests; Domain has no UnityEngine dependency.
@@ -61,7 +62,7 @@ Status reflects repository work, not feature completion in a playable build.
 ## Stage 9 — Events and life history
 - [ ] Event definitions and triggers
 - [ ] Event resolution and history log
-Acceptance: random outcomes are reproducible and persisted.
+- Acceptance: random outcomes are reproducible and persisted.
 
 ## Stage 10 — Character editor
 - [ ] Species/body selection

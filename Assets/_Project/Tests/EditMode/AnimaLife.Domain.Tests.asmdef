@@ -2,7 +2,9 @@
   "name": "AnimaLife.Domain.Tests",
   "rootNamespace": "AnimaLife.Domain.Tests",
   "references": [
-    "AnimaLife.Domain"
+    "AnimaLife.Domain",
+    "AnimaLife.Application",
+    "AnimaLife.Infrastructure"
   ],
   "includePlatforms": [
     "Editor"
