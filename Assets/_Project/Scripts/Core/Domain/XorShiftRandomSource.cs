@@ -28,12 +28,12 @@ namespace AnimaLife.Domain
                 throw new ArgumentOutOfRangeException(nameof(maxExclusive), "Maximum must be greater than minimum.");
 
             ulong range = (ulong)((long)maxExclusive - minInclusive);
-            ulong limit = ulong.MaxValue - (ulong.MaxValue % range);
+            ulong threshold = unchecked(0UL - range) % range;
             ulong sample;
             do
             {
                 sample = NextUInt64();
-            } while (sample >= limit);
+            } while (sample < threshold);
 
             return (int)(minInclusive + (long)(sample % range));
         }

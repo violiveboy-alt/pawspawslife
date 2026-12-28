@@ -22,7 +22,7 @@ namespace AnimaLife.Domain
                 throw new ArgumentOutOfRangeException(nameof(schemaVersion));
             if (string.IsNullOrWhiteSpace(gameVersion))
                 throw new ArgumentException("Game version is required.", nameof(gameVersion));
-            if (payload == null)
+            if (ReferenceEquals(payload, null))
                 throw new ArgumentNullException(nameof(payload));
 
             SchemaVersion = schemaVersion;
